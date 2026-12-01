@@ -1,0 +1,12 @@
+Problem 203: Unique By Key
+
+Create a generic function called uniqueBy that removes duplicate
+items from an array based on a key returned by a selector function.
+
+Requirements:
+1. Accept a readonly array of items.
+2. Accept a custom key selector function.
+3. Remove items with duplicate keys.
+4. Preserve the first occurrence of each item.
+5. Preserve the original order of unique items.
+6. Use TypeScript generics and Set.
