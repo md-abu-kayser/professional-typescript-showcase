@@ -1,0 +1,11 @@
+Problem 202: Generic Group By
+
+Create a generic function called groupBy that groups array elements
+based on a key returned by a selector function.
+
+Requirements:
+1. Accept a readonly array of items.
+2. Accept a selector function that returns a grouping key.
+3. Group items using their selected keys.
+4. Return a Map containing the grouped items.
+5. Preserve the original order of items within each group.
