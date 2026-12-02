@@ -1,0 +1,11 @@
+Problem 201: Safe JSON Parsing
+
+Create a generic function called safeJsonParse that accepts a JSON
+string and a validation function.
+
+Requirements:
+1. Parse the JSON string safely.
+2. Validate the parsed value using the provided type guard.
+3. Return the parsed data when validation succeeds.
+4. Return an error message when parsing or validation fails.
+5. Use TypeScript generics and discriminated union types.
