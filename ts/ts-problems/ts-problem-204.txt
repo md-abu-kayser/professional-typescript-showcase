@@ -1,0 +1,12 @@
+Problem 204: Async Retry Utility
+
+Create a generic asynchronous function called retry that retries
+a failed asynchronous operation.
+
+Requirements:
+1. Accept an asynchronous task function.
+2. Allow configuring the maximum number of attempts.
+3. Support an optional delay between attempts.
+4. Return the result when an attempt succeeds.
+5. Throw the last encountered error when all attempts fail.
+6. Validate the retry configuration.

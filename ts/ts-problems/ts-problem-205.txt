@@ -1,0 +1,11 @@
+Problem 205: Deferred Promise
+
+Create a generic function called createDeferred that returns an
+object containing a Promise and external resolve and reject methods.
+
+Requirements:
+1. Create a new Promise.
+2. Expose its resolve method.
+3. Expose its reject method.
+4. Preserve the Promise's generic type.
+5. Return all three members through a typed interface.
